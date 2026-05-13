@@ -5,6 +5,7 @@ Local artifact storage helpers for Docling runs.
 from __future__ import annotations
 
 import json
+import os
 import re
 from pathlib import Path
 from typing import Any
@@ -23,6 +24,14 @@ def backend_root() -> Path:
     for parent in current_path.parents:
         if parent.name == "backend":
             return parent
+
+    # Docker images copy the backend contents directly into /app, so there is no
+    # parent directory named "backend" at runtime. Fall back to the configured
+    # working directory when the package root is available there.
+    cwd = Path.cwd().resolve()
+    if (cwd / "app").is_dir():
+        return cwd
+
     raise RuntimeError(f"Could not locate backend root from path: {current_path}")
 
 
@@ -30,6 +39,10 @@ def default_artifact_root() -> Path:
     """
     Get the default directory for storing Docling artifacts.
     """
+
+    configured_root = (os.getenv("DOCLING_ARTIFACT_ROOT") or "").strip()
+    if configured_root:
+        return Path(configured_root)
 
     return backend_root() / "_local_uploads" / "docling_artifacts"
 

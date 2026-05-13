@@ -2944,3 +2944,57 @@ Answer:
 Core answer
 (Sources: x.pdf)
 ==================================================
+==================================================
+DEBUG: ANSWER GENERATION REQUEST
+--------------------------------------------------
+Timestamp: 2026-05-13T08:35:51.925725+00:00
+Provider: OLLAMA
+Model: hf.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF:Q4_K_M
+Context Length: 3709
+
+<QUERY>
+帮我总结一下year2的20学分的模块
+</QUERY>
+
+<CONTEXT>
+[1]
+file_name: COMP2007-Operating-Systems-and-Concurrency.pdf
+page_content: "## Module Overview\n\n- Academic Year: 2026\n\n- Module Code: COMP2007\n\n- Level: 2 (20.00 Credits)\n\n- School: Computer Science\n\n- Convenors: Dan Marsden, Dr Geert De Maere\n\n- Semester: Autumn UK\n\n- Target Students: Level 2 students in the School of Computer Science.\n\n- Method of Delivery: Face to Face"
+
+[2]
+file_name: COMP2012-Languages-and-Computation.pdf
+page_content: "## Module Overview\n\n- Academic Year: 2026\n\n- Module Code: COMP2012\n\n- Level: 2 (10.00 Credits)\n\n- School: Computer Science\n\n- Convenor: Dr Thorsten Altenkirch\n\n- Semester: Spring UK\n\n- Target Students: Level 2 students in the School of Computer Science.\n\n- Theme: Foundations of Computer Science."
+
+[3]
+file_name: COMP1043-Mathematics-for-Computer-Scientists-2.pdf
+page_content: "## Content Summary\n\nThe module focuses on two primary mathematical pillars relevant to modern computing:\n\n- Linear Algebra: Understanding vectors, matrices, and their transformations.\n\n- Calculus: Core principles of differentiation and integration applied to computational contexts.\n\n- Logical Reasoning: Developing the ability to apply simple logical proofs and mathematical notation to diverse problem sets."
+
+[4]
+file_name: COMP3011-Computer Graphics.pdf
+page_content: "## Student summary of content\n\nThis module covers the fundamental principles of 3D computer graphics, focusing on how to represent and render three-dimensional worlds on a two-dimensional screen."
+
+[5]
+file_name: COMP3074-Human-AI Interaction.pdf
+page_content: "## Student summary of content\n\nThis module is situated at the intersection of the Human-Computer Interaction and Artificial Intelligence and Optimisation themes. It introduces the design of human-AI interaction to ensure AI-driven systems are beneficial and useful."
+
+[6]
+file_name: COMP3013-Software in Society.pdf
+page_content: "## Student summary of content\n\nThis module explores the deep connections between software and society through highly interactive sessions. It situates software development and design within the contemporary world, encouraging critical engagement with innovations and controversies."
+
+[7]
+file_name: COMP3091-Artificial Intelligence-principles and application.pdf
+page_content: "## Student summary of content\n\nThis module provides a high-level and broad introduction to Artificial Intelligence, focusing on practical and applied aspects. The module spans two semesters, the first focusing on 'AI literacy' and the second on 'modern AI techniques'."
+
+[8]
+file_name: COMP3088-Small-group Study in Computer Science.pdf
+page_content: "## Student summary of content\n\nThis module consists of a small group of students studying a resource (e.g. a textbook, collection of papers or a set of video lectures) on a contemporary computer science topic, under the supervision of a member of academic or research staff (the group leader)."
+
+[9]
+file_name: COMP3016-Industrial Experience.pdf
+page_content: "## Student summary of content\n\nThis module allows students to obtain academic credit for activities relating to industrial experience within a Computer Science or Software Engineering enterprise. It accredits reflection on practical, realworld experience that cannot be taught through traditional lectures."
+
+[10]
+file_name: COMP2011-Artificial Intelligence Methods (10 credits).pdf
+page_content: "## Student summary of content\n\nThis module builds on the first-year Fundamentals of AI, introducing new areas and focusing on the AI research strengths within the School. It serves as a launchpad for advanced topics, particularly modern search and optimization techniques."
+</CONTEXT>
+--------------------------------------------------
